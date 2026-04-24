@@ -1,0 +1,5 @@
+outputs/eval/
+outputs/samples/
+models/training_checkpoint.pth
+*.pth
+!models/generator_final.pth
